@@ -1,0 +1,5 @@
+df <- read.csv("data.csv")
+head(df, 5)
+tail(df, 5)
+mean(df$Salary)
+summary(df)
